@@ -1,0 +1,7 @@
+*.log
+
+build/
+bin/
+run/
+run-data/
+.gradle/
