@@ -99,7 +99,7 @@ public class AgentEntity extends Mob implements InventoryCarrier {
 
     @Override
     @SuppressWarnings("null")
-    protected void dropCustomDeathLoot(DamageSource source, int p_21386_, boolean p_21387_) {
+    protected void dropCustomDeathLoot(DamageSource source, int looting, boolean recentlyHit) {
         for (EquipmentSlot equipmentslot : EquipmentSlot.values()) {
             var itemstack = getItemBySlot(equipmentslot);
             if (!itemstack.isEmpty() && !EnchantmentHelper.hasVanishingCurse(itemstack)) {

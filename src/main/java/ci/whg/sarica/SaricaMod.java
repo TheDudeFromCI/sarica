@@ -18,7 +18,7 @@ public class SaricaMod {
     private static final Logger LOGGER = LogUtils.getLogger();
 
     public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES,
-            MODID);
+        MODID);
 
     public SaricaMod(FMLJavaModLoadingContext context) {
         var modEventBus = context.getModEventBus();
